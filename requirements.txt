@@ -1,0 +1,37 @@
+# Core LangGraph & LangChain
+langgraph>=0.2.0
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-openai>=0.1.0
+langsmith>=0.1.0
+
+# Environment & Configuration
+python-dotenv>=1.0.0
+
+# Data Validation & Serialization
+pydantic>=2.0.0
+
+# HTTP Requests (Credit Bureau API calls)
+requests>=2.31.0
+httpx>=0.27.0
+
+# Fuzzy String Matching (Document & KYC Verification Agent)
+rapidfuzz>=3.0.0
+
+# Date Parsing (ID expiration date validation)
+python-dateutil>=2.8.0
+
+# API Server (REST — exposes loan origination endpoint)
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# Chainlit UI (agent workflow chat interface — not Gradio / Streamlit)
+chainlit>=1.1.0
+
+# Logging & Monitoring
+structlog>=24.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
